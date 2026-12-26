@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="sunfyre/sunfyre.vcxproj" />
+  <Project Path="sunfyre/sunfyre.vcxproj" Id="e6a7df72-d711-433a-bcea-8368311709e1" />
 </Solution>
