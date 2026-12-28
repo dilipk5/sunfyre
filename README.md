@@ -36,14 +36,6 @@ cd sunfyre
 # build command (make / msbuild / cl.exe, etc.)
 ```
 
-## ⚠️ Disclaimer
-
-Sunfyre is intended **strictly for authorized red team engagements, CTFs, and malware development research** in environments you own or have explicit permission to test. The author assumes no liability for misuse. Always operate within the scope of a signed engagement and applicable law.
-
-## 📄 License
-
-Specify your license here (e.g., MIT).
-
 ## Demo
 
 <img width="2446" height="1209" alt="image" src="https://github.com/user-attachments/assets/8252cffe-1c88-43bf-b881-55c2af68e427" />
